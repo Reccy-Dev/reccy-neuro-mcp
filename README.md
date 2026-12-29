@@ -38,6 +38,8 @@ Neurotech is technology that works with the brain and nerves, such as brain impl
 
 ## Add reccy neuro to your app
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-reccy-dev-reccy-neuro-mcp-aebd4d15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-reccy-dev-reccy-neuro-mcp-aebd4d15)
+
 Click the arrow beside your app to see the steps. When a step asks for an address or URL, paste this one:
 
 ```text
